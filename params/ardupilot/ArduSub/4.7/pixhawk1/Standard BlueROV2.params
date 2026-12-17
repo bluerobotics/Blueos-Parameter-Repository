@@ -1,3 +1,5 @@
 %include "../../hardware/boards/pixhawk1.params"
 %include "../base.params"
 %include "../standard.params"
+
+TEMP2_BUS: 1, // i2c-1, for Celsius TMP119

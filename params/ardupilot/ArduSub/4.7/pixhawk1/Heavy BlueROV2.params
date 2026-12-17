@@ -3,3 +3,5 @@
 %include "../heavy.params"
 SERVO10_FUNCTION: 7, // mount pitch
 SERVO9_FUNCTION: 181, // lights 1
+
+TEMP2_BUS: 1, // i2c-1, for Celsius TMP119
